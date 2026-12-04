@@ -1,11 +1,13 @@
-"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Exclude from Simulation","Exclude from Position Files","Footprint","Datasheet"
-"BT1","1","Battery_Cell","","","","","${EXCLUDE_FROM_POS_FILES}","Battery:BatteryHolder_Keystone_3002_1x2032",""
-"BZ1","1","Buzzer","","","","","${EXCLUDE_FROM_POS_FILES}","Buzzer_Beeper:Buzzer_12x9.5RM7.6",""
-"C1","1","100nf","","","","","${EXCLUDE_FROM_POS_FILES}","Capacitor_SMD:C_0805_2012Metric",""
-"D1,D2,D3","3","LED","","","","","${EXCLUDE_FROM_POS_FILES}","LED_SMD:LED_0805_2012Metric",""
-"J1","1","Conn_01x03_Pin","","","","","${EXCLUDE_FROM_POS_FILES}","Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",""
-"R1","1","100","","","","","${EXCLUDE_FROM_POS_FILES}","Resistor_SMD:R_0805_2012Metric",""
-"R2,R3,R4","3","300","","","","","${EXCLUDE_FROM_POS_FILES}","Resistor_SMD:R_0805_2012Metric",""
-"SW1","1","SW_SPDT","","","","","${EXCLUDE_FROM_POS_FILES}","Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q",""
-"SW2","1","SW_Push","","","","","${EXCLUDE_FROM_POS_FILES}","Button_Switch_THT:SW_PUSH_6mm",""
-"U1","1","ATtiny412-SS","","","","","${EXCLUDE_FROM_POS_FILES}","Package_SO:SOIC-8_3.9x4.9mm_P1.27mm","http://ww1.microchip.com/downloads/en/DeviceDoc/40001911A.pdf"
+Reference,Qty,Value,Description,Manufacturer,MPN,DigiKey PN,Unit Price (USD),Total (USD),Footprint
+U1,1,ATtiny412-SS,8-bit AVR 8-pin MCU 4KB Flash SOIC-8,Microchip,ATTINY412-SSN,ATTINY412-SSN-ND,0.56,0.56,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+BT1,1,CR2032 Holder,Coin Cell Retainer SMD 20mm,Keystone Electronics,3002,36-3002-ND,0.57,0.57,Battery:BatteryHolder_Keystone_3002_1x2032
+BZ1,1,Buzzer,Through-Hole Buzzer 12mm 7.6mm Pitch,Adafruit,1536,1528-1536-ND,0.95,0.95,Buzzer_Beeper:Buzzer_12x9.5RM7.6
+SW1,1,SW_SPDT,Slide Switch SPDT Straight Through-Hole,C&K,OS102011MS2QN1,CKN9559-ND,0.85,0.85,Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q
+SW2,1,SW_Push,Tactile Switch 6x6mm 4-Pin Through-Hole,Omron Electronics,B3F-1000,SW400-ND,0.35,0.35,Button_Switch_THT:SW_PUSH_6mm
+J1,1,Conn_01x03_Pin,1x3 2.54mm Vertical Pin Header,Wurth Elektronik,61300311121,732-5316-ND,0.15,0.15,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+C1,1,100nF,Ceramic Cap 0.1uF 50V X7R 0805,Yageo,CC0805KRX7R9BB104,311-1140-1-ND,0.10,0.10,Capacitor_SMD:C_0805_2012Metric
+R1,1,100,Resistor 100 Ohm 1% 1/8W 0805,Yageo,RC0805FR-07100RL,311-100CRCT-ND,0.08,0.08,Resistor_SMD:R_0805_2012Metric
+R2;R3;R4,3,300,Resistor 300 Ohm 1% 1/8W 0805,Yageo,RC0805FR-07300RL,311-300CRCT-ND,0.08,0.24,Resistor_SMD:R_0805_2012Metric
+D1,1,Green LED,LED Green Clear 0805 SMD,Wurth Elektronik,150080GS75000,732-4978-1-ND,0.55,0.55,LED_SMD:LED_0805_2012Metric
+D2,1,Yellow LED,LED Yellow Clear 0805 SMD,Lite-On,LTST-S220YKT,160-2003-1-ND,0.50,0.50,LED_SMD:LED_0805_2012Metric
+D3,1,Red LED,LED Red Clear 0805 SMD,Lite-On,LTST-S220EKT,160-1434-1-ND,0.50,0.50,LED_SMD:LED_0805_2012Metric
