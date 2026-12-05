@@ -1,11 +1,14 @@
-"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
-1;"BT1";"BatteryHolder_Keystone_3002_1x2032";1;"Battery_Cell";;;
-2;"BZ1";"Buzzer_12x9.5RM7.6";1;"Buzzer";;;
-3;"C1";"C_0805_2012Metric";1;"100nf";;;
-4;"D1, D2, D3";"LED_0805_2012Metric";3;"LED";;;
-5;"J1";"PinHeader_1x03_P2.54mm_Vertical";1;"Conn_01x03_Pin";;;
-6;"R1";"R_0805_2012Metric";1;"100";;;
-7;"R2, R3, R4";"R_0805_2012Metric";3;"300";;;
-8;"SW1";"SW_Slide_SPDT_Straight_CK_OS102011MS2Q";1;"SW_SPDT";;;
-9;"SW2";"SW_PUSH_6mm";1;"SW_Push";;;
-10;"U1";"SOIC-8_3.9x4.9mm_P1.27mm";1;"ATtiny412-SS";;;
+Id,Designator,Footprint,Quantity,Designation,Manufacturer,MPN,DigiKey PN,Unit Price (USD),Total (USD),Link
+1,BT1,BatteryHolder_Keystone_3002_1x2032,1,CR2032 Holder,Keystone Electronics,3002,36-3002-ND,0.57,0.57,https://www.digikey.com/en/products/result?keywords=36-3002-ND
+2,BATT,Coin Cell 20mm,1,3V CR2032 Battery,Energizer,CR2032VP,N189-ND,0.44,0.44,https://www.digikey.com/en/products/result?keywords=N189-ND
+3,BZ1,Buzzer_12x9.5RM7.6,1,3V Buzzer 12mm 7.6mm Pitch,PUI Audio,AI-1223-TWT-3V-2-R,668-1456-ND,1.77,1.77,https://www.digikey.com/en/products/result?keywords=668-1456-ND
+4,C1,C_0805_2012Metric,1,100nF,Yageo,CC0805KRX7R9BB104,311-1140-1-ND,0.10,0.10,https://www.digikey.com/en/products/result?keywords=311-1140-1-ND
+5,D1,LED_0805_2012Metric,1,Green LED,Wurth Elektronik,150080GS75000,732-4983-1-ND,0.60,0.60,https://www.digikey.com/en/products/result?keywords=732-4983-1-ND
+6,D2,LED_0805_2012Metric,1,Yellow LED,Wurth Elektronik,150080YS75000,732-4987-1-ND,0.60,0.60,https://www.digikey.com/en/products/result?keywords=732-4987-1-ND
+7,D3,LED_0805_2012Metric,1,Red LED,Wurth Elektronik,150080RS75000,732-4984-1-ND,0.60,0.60,https://www.digikey.com/en/products/result?keywords=732-4984-1-ND
+8,J1,PinHeader_1x03_P2.54mm_Vertical,1,Conn_01x03_Pin,Wurth Elektronik,61300311121,732-5316-ND,0.15,0.15,https://www.digikey.com/en/products/result?keywords=732-5316-ND
+9,R1,R_0805_2012Metric,1,100 Ohm,Yageo,RC0805FR-07100RL,311-100CRCT-ND,0.08,0.08,https://www.digikey.com/en/products/result?keywords=311-100CRCT-ND
+10,"R2, R3, R4",R_0805_2012Metric,3,300 Ohm,Yageo,RC0805FR-07300RL,311-300CRCT-ND,0.08,0.24,https://www.digikey.com/en/products/result?keywords=311-300CRCT-ND
+11,SW1,SW_Slide_SPDT_Straight_CK_OS102011MS2Q,1,SW_SPDT,C&K,OS102011MS2QN1,CKN9565-ND,0.85,0.85,https://www.digikey.com/en/products/result?keywords=CKN9565-ND
+12,SW2,SW_PUSH_6mm,1,SW_Push,Omron Electronics,B3F-1000,SW400-ND,0.35,0.35,https://www.digikey.com/en/products/result?keywords=SW400-ND
+13,U1,SOIC-8_3.9x4.9mm_P1.27mm,1,ATtiny412-SS,Microchip,ATTINY412-SSNR,ATTINY412-SSNRCT-ND,0.58,0.58,https://www.digikey.com/en/products/result?keywords=ATTINY412-SSNRCT-ND
