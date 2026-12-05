@@ -87,5 +87,5 @@
   <li><code>JOURNAL.md</code> - my design log, including the problems I ran into</li>
 </ul>
 
-Thanks 
-Abhiraj 
+<p>Thanks,<br>Abhiraj 
+</br></p>
